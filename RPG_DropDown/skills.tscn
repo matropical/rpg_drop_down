@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://pslhcedbtu16"]
+
+[node name="Skills" type="VBoxContainer"]
+offset_left = 118.0
+offset_top = 208.0
+offset_right = 253.0
+offset_bottom = 461.0
+theme_override_constants/separation = 10

@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://b252i0qdfau3f"
+
+[deps]
+
+files=["res://RPG_Class_System - Sheet1.Class.translation", "res://RPG_Class_System - Sheet1.Description.translation", "res://RPG_Class_System - Sheet1.Skills.translation"]
+
+source_file="res://RPG_Class_System - Sheet1.csv"
+dest_files=["res://RPG_Class_System - Sheet1.Class.translation", "res://RPG_Class_System - Sheet1.Description.translation", "res://RPG_Class_System - Sheet1.Skills.translation"]
+
+[params]
+
+compress=true
+delimiter=0

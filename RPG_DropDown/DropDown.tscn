@@ -1,0 +1,65 @@
+[gd_scene load_steps=3 format=3 uid="uid://sigagl2umo0j"]
+
+[ext_resource type="Script" path="res://RPGClasses.gd" id="1_7novl"]
+[ext_resource type="PackedScene" uid="uid://pslhcedbtu16" path="res://skills.tscn" id="2_ggdyb"]
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 1.0
+offset_top = 11.0
+offset_right = 1.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7novl")
+
+[node name="OptionButton" type="OptionButton" parent="."]
+layout_mode = 0
+offset_right = 45.0
+offset_bottom = 20.0
+
+[node name="Class" type="Label" parent="."]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 45.0
+offset_right = 255.0
+offset_bottom = 68.0
+text = "Class"
+
+[node name="Description" type="Label" parent="."]
+layout_mode = 0
+offset_left = 115.0
+offset_top = 74.0
+offset_right = 255.0
+offset_bottom = 204.0
+text = "Description"
+
+[node name="Skills" parent="." instance=ExtResource("2_ggdyb")]
+layout_mode = 0
+offset_left = 129.0
+offset_top = 226.0
+offset_right = 264.0
+offset_bottom = 479.0
+
+[node name="Button" type="Button" parent="Skills"]
+layout_mode = 2
+text = "Skill 1"
+
+[node name="Button2" type="Button" parent="Skills"]
+layout_mode = 2
+text = "Skill 2"
+
+[node name="Button3" type="Button" parent="Skills"]
+layout_mode = 2
+text = "Skill 3"
+
+[node name="Button4" type="Button" parent="Skills"]
+layout_mode = 2
+text = "Skill 4"
+
+[connection signal="item_selected" from="OptionButton" to="." method="_on_option_button_item_selected"]
+
+[editable path="Skills"]
